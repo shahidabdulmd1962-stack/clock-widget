@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Clock Widget</string>
+    <string name="widget_description">Big clock with date and next alarm. Resizable.</string>
+    <string name="add_widget">Add widget to home screen</string>
+    <string name="how_to">Or long-press your home screen, tap Widgets and pick Clock Widget. To resize it, long-press the widget and drag its edges.</string>
+</resources>
